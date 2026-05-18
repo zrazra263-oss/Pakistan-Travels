@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Payment Form</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(to right,#dfe9f3,#ffffff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* PAYMENT CONTAINER */
+
+.payment-container{
+    width:90%;
+    max-width:700px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    animation:fadeIn 1s ease;
+}
+
+/* TITLE */
+
+.payment-title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.payment-title h1{
+    color:#008000;
+    font-size:40px;
+}
+
+.payment-title p{
+    color:gray;
+    margin-top:10px;
+}
+
+/* FORM */
+
+.payment-form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.full-width{
+    grid-column:1 / 3;
+}
+
+/* INPUTS */
+
+.payment-form input,
+.payment-form select,
+.payment-form textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:12px;
+    outline:none;
+    transition:0.4s;
+    font-size:16px;
+}
+
+/* HOVER & FOCUS */
+
+.payment-form input:focus,
+.payment-form select:focus,
+.payment-form textarea:focus{
+    border-color:#00a86b;
+    transform:scale(1.03);
+    box-shadow:0 0 10px rgba(0,168,107,0.3);
+}
+
+/* PAYMENT METHODS */
+
+.methods{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+}
+
+.method-card{
+    flex:1;
+    background:#f1f1f1;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    cursor:pointer;
+    transition:0.4s;
+    font-weight:bold;
+}
+
+.method-card:hover{
+    background:#008000;
+    color:white;
+    transform:translateY(-8px);
+}
+
+/* BUTTON */
+
+.pay-btn{
+    grid-column:1 / 3;
+}
+
+.pay-btn button{
+    width:100%;
+    padding:16px;
+    border:none;
+    background:#008000;
+    color:white;
+    font-size:20px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.pay-btn button:hover{
+    background:#00a86b;
+    transform:scale(1.03);
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .payment-form{
+        grid-template-columns:1fr;
+    }
+
+    .full-width{
+        grid-column:1;
+    }
+
+    .pay-btn{
+        grid-column:1;
+    }
+
+    .methods{
+        flex-direction:column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="payment-container">
+
+    <div class="payment-title">
+        <h1>Online Payment</h1>
+        <p>Pakistan Travels Secure Payment Gateway</p>
+    </div>
+
+    <form class="payment-form">
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Phone Number">
+
+        <input type="text" placeholder="City">
+
+        <div class="full-width">
+
+            <h3 style="margin-bottom:15px; color:#008000;">
+                Select Payment Method
+            </h3>
+
+            <div class="methods">
+
+                <div class="method-card">
+                    JazzCash
+                </div>
+
+                <div class="method-card">
+                    EasyPaisa
+                </div>
+
+                <div class="method-card">
+                    Visa Card
+                </div>
+
+            </div>
+
+        </div>
+
+        <input type="text" placeholder="Card Holder Name">
+
+        <input type="text" placeholder="Card Number">
+
+        <input type="text" placeholder="Expiry Date">
+
+        <input type="text" placeholder="CVV">
+
+        <textarea class="full-width"
+        rows="4"
+        placeholder="Billing Address"></textarea>
+
+        <div class="pay-btn">
+            <button type="submit">
+                Pay Now
+            </button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>

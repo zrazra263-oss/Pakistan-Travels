@@ -1,0 +1,102 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cities</title>
+    <style>
+         .container{
+      padding:50px;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:40px;
+      color:#006400;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+      transition:0.5s;
+      animation:fadeInUp 1s ease;
+    }
+
+    .card:hover{
+      transform:translateY(-10px) scale(1.03);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card h3{
+      color:#008000;
+      margin-bottom:10px;
+    }
+    </style>
+</head>
+<body>
+     <section class="container">
+    <h2 class="title">5 Provinces of Pakistan</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://timesofkarachi.pk/wp-content/uploads/2025/03/Rani.jpg">
+        <div class="card-content">
+          <h3>Sindh</h3>
+          <p>Karachi, Hyderabad, Sukkur, Larkana</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada">
+        <div class="card-content">
+          <h3>Punjab</h3>
+          <p>Lahore, Multan, Faisalabad, Rawalpindi</p>
+        </div>
+      </div>
+
+      <div class="card">5b
+        <img src="https://pakistantourntravel.com/wp-content/uploads/2024/05/khyber-pass.webp">
+        <div class="card-content">
+          <h3>KPK</h3>
+          <p>Swat, Peshawar, Abbottabad, Chitral</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+        <div class="card-content">
+          <h3>Balochistan</h3>
+          <p>Quetta, Gwadar, Ziarat, Turbat</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+        <div class="card-content">
+          <h3>Gilgit Baltistan</h3>
+          <p>Hunza, Skardu, Gilgit, Fairy Meadows</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>

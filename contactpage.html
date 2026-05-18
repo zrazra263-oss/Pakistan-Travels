@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pakistan Travels Contact</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(to right,#dfe9f3,#ffffff);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+/* MAIN CONTAINER */
+
+.contact-container{
+    width:100%;
+    max-width:1100px;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    animation:fadeIn 1s ease;
+}
+
+/* LEFT SIDE */
+
+.contact-info{
+    background:linear-gradient(to right,#006400,#00a86b);
+    color:white;
+    padding:50px;
+}
+
+.contact-info h1{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    line-height:28px;
+    margin-bottom:30px;
+}
+
+/* INFO BOX */
+
+.info-box{
+    margin-bottom:25px;
+    padding:15px;
+    border-radius:15px;
+    background:rgba(255,255,255,0.1);
+    transition:0.4s;
+}
+
+.info-box:hover{
+    transform:translateX(10px);
+    background:rgba(255,255,255,0.2);
+}
+
+/* RIGHT SIDE */
+
+.contact-form{
+    padding:50px;
+}
+
+.contact-form h2{
+    color:#008000;
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+/* FORM */
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* INPUTS */
+
+form input,
+form textarea{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+    transition:0.4s;
+}
+
+/* FOCUS */
+
+form input:focus,
+form textarea:focus{
+    border-color:#00a86b;
+    transform:scale(1.03);
+    box-shadow:0 0 10px rgba(0,168,107,0.3);
+}
+
+/* BUTTON */
+
+button{
+    padding:16px;
+    border:none;
+    background:#008000;
+    color:white;
+    font-size:18px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+button:hover{
+    background:#00a86b;
+    transform:translateY(-5px);
+}
+
+/* SOCIAL ICONS */
+
+.social-icons{
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+}
+
+.icon{
+    width:45px;
+    height:45px;
+    background:white;
+    color:#008000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    font-weight:bold;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.icon:hover{
+    transform:scale(1.2);
+    background:#00ff95;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .contact-info,
+    .contact-form{
+        padding:35px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contact-container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="contact-info">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            Pakistan Travels provides the best tourism services
+            across all provinces of Pakistan.
+        </p>
+
+        <div class="info-box">
+            <h3>📍 Address</h3>
+            <p>Karachi, Sindh, Pakistan</p>
+        </div>
+
+        <div class="info-box">
+            <h3>📞 Phone</h3>
+            <p>+92 3312743688</p>
+        </div>
+
+        <div class="info-box">
+            <h3>✉ Email</h3>
+            <p>info@pakistantravels.com</p>
+        </div>
+
+        <!-- SOCIAL -->
+
+        <div class="social-icons">
+
+            <div class="icon">F</div>
+
+            <div class="icon">I</div>
+
+            <div class="icon">T</div>
+
+            <div class="icon">Y</div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="contact-form">
+
+        <h2>Send Message</h2>
+
+        <form>
+
+            <input type="text"
+            placeholder="Enter Your Name"
+            required>
+
+            <input type="email"
+            placeholder="Enter Your Email"
+            required>
+
+            <input type="text"
+            placeholder="Subject">
+
+            <textarea rows="6"
+            placeholder="Write Your Message"></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
